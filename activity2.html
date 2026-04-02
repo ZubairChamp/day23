@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>array methods in javascript</title>
+    </head>
+    <body>
+        <h2>methods in array</h2>
+        <p id="original"></p>
+        <p id="afterjoin"></p>
+        <p id="afterdelete"></p>
+        <script>
+            var fruits=["apple","grape","pear","guava"]
+            document.getElementById("original").innerHTML=fruits
+            document.getElementById("afterjoin").innerHTML=fruits.join(" * ")
+            fruits.pop()
+            document.getElementById("afterdelete").innerHTML=fruits
+        </script>
+    </body>
+</html>
